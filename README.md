@@ -206,9 +206,9 @@ The evaluation used by the original study, which a reproduction should follow:
 
 - Heavy-atom RMSD between the predicted and the crystal ligand, in the receptor frame, with no fitting of the ligand.
 - Graph and stereo aware, with symmetry: the minimum over the automorphisms of the molecular graph (RDKit). All hydrogens are removed before mapping, including hydrogens that define a double-bond stereo label. Stereo labels on four-connected phosphorus (pseudo-chirality) are removed from both molecules first. A pose that cannot be mapped is a failure, not zero.
-- Success means RMSD of 2 Å or less. Per case, use the mean over seeds when several seeds are run.
+- Success means RMSD of 2 Å or less. This is a binary indicator per pose. When several seeds are run, the per-case value is the average of the binary per-seed success indicators, not the success of an averaged RMSD.
 - Physical validity: PoseBusters 0.6.5, `dock` configuration (22 checks). "Top1 + PB" needs both RMSD of 2 Å or less and all checks passed for the first pose.
-- Report paired differences with a case-paired bootstrap interval; a difference is only shown when the interval excludes zero.
+- Report every paired difference with its case-paired bootstrap 95 % interval (percentile interval, 10,000 resamples, seed 20261004 in the original analysis script), including when zero lies inside the interval. Claim that one method is better only when the interval excludes zero.
 - A method that uses a protein alignment to the crystal (cofolding) must say so; the ligand itself is never fitted.
 
 The evaluator code of the original study is not part of this repository.
@@ -338,10 +338,10 @@ Between releases, a known error is announced in the CHANGELOG as a known issue w
 
 ## Sources, licences and citation
 
-- **Structures and metadata:** RCSB PDB (Search API, Data API, mmCIF files and the chemical component dictionary). The PDB archive is released under CC0 1.0 by the wwPDB. Derived structure files and tables here follow that.
+- **Structures and metadata:** RCSB PDB (Search API, Data API, mmCIF files and the chemical component dictionary). Read the [wwPDB terms of use](https://www.wwpdb.org/about/usage-policies) for the source data. They apply to the PDB archive only. This repository does not grant any licence to its derived tables, shards or reference bundles.
 - **Ligand rules:** PLINDER, commit `a59a88668bdede857fc51ef5d3606eb0b0f25504`, file `ligand_utils.py` (SHA-256 `7539938265b587089275a2e17340bc7d6c826676295d1786c4ca2062289ff337`) and the artefact list named above. Their rules were ported; no PLINDER file is copied here.
 - **Tools used in selection:** MMseqs2, RDKit, gemmi, NumPy. Evaluation uses PoseBusters 0.6.5.
 - **Reference sets used only for strata:** PDBbind v2020 and PoseBusters v1. They are third-party data under their own terms and are not included.
 - **Time scope:** Passaro et al., Boltz-2, as cited above. Related time-split benchmarks that were noted at design time: Runs N' Poses (bioRxiv 2025.02.03.636309) and Bento (bioRxiv 2025.12.30.696741). Overlap of identities with them was planned but is not reported here.
-- **Code licence:** not chosen yet. A licence file must be added before any public release.
+- **Licences for this repository:** none chosen yet, neither for the code nor for the derived tables, shards and reference bundles. A licence decision and file must come before any public release.
 - **Citation:** to be added at the first release.
