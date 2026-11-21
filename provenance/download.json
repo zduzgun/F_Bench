@@ -1,0 +1,10 @@
+{
+  "files_downloaded": 15520,
+  "files_manifest_sha256": "f47921a31e1820ea7b2a3d16c91609cd7a9ac1894d9a9bfc046f68bdc0518b93",
+  "in_count": 7760,
+  "out_count": 7760,
+  "output_sha256": "8e6b7421843bf75537964a21cd3b0a8da0747c8f2032def06bf56dc3d594ce25",
+  "rejected_by_reason": {},
+  "stage": "download",
+  "utc": "2026-10-10T12:46:11.905377+00:00"
+}

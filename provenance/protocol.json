@@ -1,0 +1,57 @@
+{
+  "thresholds": {
+    "cluster_cap": 3,
+    "completeness": 1.0,
+    "cov_mode": 0,
+    "coverage": 0.5,
+    "distance": 4.0,
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O",
+      "S",
+      "P",
+      "F",
+      "Cl",
+      "Br",
+      "I"
+    ],
+    "fingerprint_bits": 2048,
+    "fingerprint_radius": 2,
+    "formula_weight_max": 800,
+    "formula_weight_min": 200,
+    "heavy_max": 85,
+    "ligand_tanimoto": 0.7,
+    "method": "X-RAY DIFFRACTION",
+    "new_target_min": 200,
+    "plinder_max_charge": 6,
+    "plinder_max_linker": 12,
+    "plinder_min_c": 2,
+    "plinder_min_heavy": 5,
+    "r_free_max": 0.3,
+    "release_from": "2023-06-01",
+    "release_to": "2026-09-30",
+    "resolution_max": 2.5,
+    "rscc_min": 0.9,
+    "sequence_identity": 0.3,
+    "total_min": 1000
+  },
+  "versions": {
+    "gemmi": "0.7.5",
+    "mmseqs": "8cc5ce367b5638c4306c2d7cfc652dd099a4643f",
+    "numpy": "2.3.5",
+    "python": "3.13.15 (main, Sep 29 2026, 15:01:28) [Clang 22.1.3 ]",
+    "rdkit": "2025.09.4"
+  },
+  "selector_sha256": "f8f0140295c11b51a98e9658b7c286ac6e44d3acaa91ffc711a704b9a04b2011",
+  "helper_sha256": "f7d3d766b1e3bfa525339aecaa9446e56423cb4dbd9276ca00477c8fb5be64b6",
+  "sort_keys": {
+    "cluster": "resolution ascending, PDB id ascending; greedy diverse ligands, cap 3",
+    "ligand": "contacts descending, RSCC descending, RSR ascending (missing last), instance id ascending, assembly copy id ascending",
+    "meta": "search ids in batches of 100",
+    "output": "PDB id ascending",
+    "pocket_chain": "protein contact count descending, label asym id ascending",
+    "search": "PDB id ascending"
+  }
+}

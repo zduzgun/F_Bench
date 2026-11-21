@@ -1,0 +1,74 @@
+{
+  "query": {
+    "logical_operator": "and",
+    "nodes": [
+      {
+        "parameters": {
+          "attribute": "exptl.method",
+          "operator": "exact_match",
+          "value": "X-RAY DIFFRACTION"
+        },
+        "service": "text",
+        "type": "terminal"
+      },
+      {
+        "parameters": {
+          "attribute": "rcsb_accession_info.initial_release_date",
+          "operator": "range",
+          "value": {
+            "from": "2023-06-01",
+            "include_lower": true,
+            "include_upper": true,
+            "to": "2026-09-30"
+          }
+        },
+        "service": "text",
+        "type": "terminal"
+      },
+      {
+        "parameters": {
+          "attribute": "rcsb_entry_info.resolution_combined",
+          "operator": "less_or_equal",
+          "value": 2.5
+        },
+        "service": "text",
+        "type": "terminal"
+      },
+      {
+        "parameters": {
+          "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+          "operator": "greater_or_equal",
+          "value": 1
+        },
+        "service": "text",
+        "type": "terminal"
+      },
+      {
+        "parameters": {
+          "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+          "operator": "greater_or_equal",
+          "value": 1
+        },
+        "service": "text",
+        "type": "terminal"
+      },
+      {
+        "parameters": {
+          "attribute": "refine.ls_R_factor_R_free",
+          "operator": "less_or_equal",
+          "value": 0.3
+        },
+        "service": "text",
+        "type": "terminal"
+      }
+    ],
+    "type": "group"
+  },
+  "request_options": {
+    "paginate": {
+      "rows": 10000,
+      "start": 0
+    }
+  },
+  "return_type": "entry"
+}

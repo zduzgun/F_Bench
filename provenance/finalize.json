@@ -1,0 +1,10 @@
+{
+  "F0": "PASS",
+  "in_count": 1515,
+  "out_count": 1515,
+  "rejected_by_reason": {},
+  "selected_ids_sha256": "15c62412017224c484bb98d79303f8ef31922a2a7d15d2473ee58a476ad846a9",
+  "selected_jsonl_sha256": "a05acdd879bf2dd5587f0fc17524a2ebf47a66094b3b8b525b136fd2bcb58a34",
+  "stage": "finalize",
+  "utc": "2026-10-10T13:38:39.215096+00:00"
+}

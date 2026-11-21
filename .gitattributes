@@ -1,0 +1,10 @@
+# Frozen data must hash identically in every clone, whatever core.autocrlf says.
+/data/** -text
+/provenance/** -text
+/SHA256SUMS -text
+# Authored text uses LF everywhere.
+*.py text eol=lf
+*.md text eol=lf
+/VERSION text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

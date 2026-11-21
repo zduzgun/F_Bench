@@ -1,0 +1,14 @@
+{
+  "fasta_sha256": "1fcafac4e78976a51fa0a6e5d85d3174a16f1fc35f804abf738c59d434c5ff50",
+  "in_count": 5371,
+  "map_sha256": "32cb57a68b964a1a9f7898bd0b30df0d30f6ad3ee84411ff9f5f1dd4f28d95fc",
+  "n_clusters": 977,
+  "out_count": 1515,
+  "output_sha256": "829a9b56de20c96e45d89d414ed61045dc3f78840b39087561f10eccfd04d455",
+  "rejected_by_reason": {
+    "cluster_cap": 2852,
+    "cluster_ligand_similarity": 1004
+  },
+  "stage": "cluster",
+  "utc": "2026-10-10T13:12:44.600598+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "in_count": 7760,
+  "instance_rejections": {
+    "no_protein_contacts": 4,
+    "not_in_assembly1": 3464,
+    "other_nonpolymer_clash": 6108
+  },
+  "out_count": 5371,
+  "output_sha256": "d285c0161ffb61829d9f3edd8d45619512839e58f09db96c4e571dd54ac3bf15",
+  "rejected_by_reason": {
+    "no_geometry_passing_instance": 2389
+  },
+  "stage": "geom",
+  "utc": "2026-10-10T13:12:37.535151+00:00"
+}

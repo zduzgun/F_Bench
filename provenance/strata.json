@@ -1,0 +1,17 @@
+{
+  "in_count": 1515,
+  "missing_reference_fp_sequence_match_count": 8,
+  "out_count": 1515,
+  "output_sha256": "a05acdd879bf2dd5587f0fc17524a2ebf47a66094b3b8b525b136fd2bcb58a34",
+  "reference_receipt_sha256": "f32ff90f8e3c4bb7c9cd6c9e8a0a7b6490599f9f14120515d131fd32ed982a47",
+  "rejected_by_reason": {
+    "reference_pdb_id": 0
+  },
+  "stage": "strata",
+  "strata": {
+    "known_target_new_ligand": 592,
+    "new_target": 641,
+    "similar": 282
+  },
+  "utc": "2026-10-10T13:38:23.643784+00:00"
+}

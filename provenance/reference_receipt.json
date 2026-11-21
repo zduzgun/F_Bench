@@ -1,0 +1,65 @@
+{
+  "all_reference_ids_and_sequences_retained": true,
+  "chains": 38462,
+  "failed_ligands": [
+    {
+      "id": "1lvk",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "2pll",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "3vjs",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "3vjt",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "4hrd",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    }
+  ],
+  "fingerprints": 19460,
+  "missing_fingerprints": [
+    {
+      "id": "1lvk",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "2pll",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "3vjs",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "3vjt",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    },
+    {
+      "id": "4hrd",
+      "reason": "unreadable_ligand",
+      "reference": "pdbbind"
+    }
+  ],
+  "pb_count": 428,
+  "pb_ids_sha256": "de03229944b1b2d6782f05e658e1a890675c8df7f8e5672df51f280a394c703a",
+  "pb_zip_sha256": "495a8f432ee5612c0dfa3cc582829f112bfca3c29dddc2db2c3a8dc7609e721c",
+  "pdbbind_count": 19037,
+  "reference_inputs_sha256": "2b1e1297acb1e8fae2d92cfbd0fd97740a64c3f5f5ba94fff9e18730837051cd",
+  "unexpected_failures": []
+}

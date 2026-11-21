@@ -1,0 +1,27 @@
+{
+  "in_count": 22318,
+  "instance_rejections": {
+    "alternate_location": 2054,
+    "artifact_code": 27586,
+    "artifact_smiles": 15,
+    "covalent_polymer": 1822,
+    "dummy_code": 674,
+    "elements": 2489,
+    "excluded_mol": 64696,
+    "formula_weight": 10679,
+    "incomplete": 1015,
+    "ion": 79626,
+    "rscc": 7776,
+    "stereo_smiles": 31,
+    "validation_missing": 33
+  },
+  "instances_in": 214327,
+  "instances_out": 15831,
+  "out_count": 7760,
+  "output_sha256": "d9414525b07ec92c186041c95481011aa9a0d5f07af148cdcc65eeb6b6827f19",
+  "rejected_by_reason": {
+    "no_passing_instance": 14558
+  },
+  "stage": "filter",
+  "utc": "2026-10-10T11:47:58.068419+00:00"
+}
