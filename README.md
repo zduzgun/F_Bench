@@ -345,3 +345,7 @@ Between releases, a known error is announced in the CHANGELOG as a known issue w
 - **Time scope:** Passaro et al., Boltz-2, as cited above. Related time-split benchmarks that were noted at design time: Runs N' Poses (bioRxiv 2025.02.03.636309) and Bento (bioRxiv 2025.12.30.696741). Overlap of identities with them was planned but is not reported here.
 - **Licences for this repository:** none chosen yet, neither for the code nor for the derived tables, shards and reference bundles. A licence decision and file must come before any public release.
 - **Citation:** to be added at the first release.
+
+## Acknowledgments
+
+We thank the [wwPDB](https://www.wwpdb.org) team and structural biology depositors for maintaining the open Protein Data Bank archive, and the [PLINDER](https://github.com/plinder-org/plinder), [PoseBusters](https://github.com/maabuu/posebusters), [Boltz-2](https://github.com/jwohlwend/boltz), [MMseqs2](https://github.com/soedinglab/MMseqs2), [RDKit](https://github.com/rdkit/rdkit), and [Gemmi](https://github.com/project-gemmi/gemmi) teams for making their ligand curation rules, validation tools, and open-source structural bioinformatics libraries available to the community. We also thank the Barcelona Supercomputing Center (BSC-CNS, MareNostrum 5) and TÜBİTAK ULAKBİM (TRUBA) for high-performance computing resources.
