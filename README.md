@@ -351,7 +351,7 @@ Between releases, a known error is announced in the CHANGELOG as a known issue w
 
 ### License
 
-F_Bench is prepared for release under the [Apache License, Version 2.0](LICENSE) (`SPDX-License-Identifier: Apache-2.0`). The license permits academic and commercial use, modification, and redistribution subject to its terms.
+F_Bench is licensed under the [Apache License, Version 2.0](LICENSE) (`SPDX-License-Identifier: Apache-2.0`). The license permits academic and commercial use, modification, and redistribution subject to its terms.
 
 Third-party software, model weights, datasets, and other materials retain their respective upstream licenses. See [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for component-level details.
 
@@ -370,3 +370,7 @@ Optional enterprise support, custom integrations, and managed deployment service
 ### Trademark
 
 The Apache-2.0 software license does not grant rights to use `KITE`, `KITE Studio`, `KITE Apex`, `KITE Affinity`, or `AssayHub` names, logos, or branding beyond reasonable nominative attribution permitted by applicable law and Section 6 of the license. See [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
+
+## Acknowledgments
+
+We thank the [wwPDB](https://www.wwpdb.org) team and structural biology depositors for maintaining the open Protein Data Bank archive, and the [PLINDER](https://github.com/plinder-org/plinder), [PoseBusters](https://github.com/maabuu/posebusters), [Boltz-2](https://github.com/jwohlwend/boltz), [MMseqs2](https://github.com/soedinglab/MMseqs2), [RDKit](https://github.com/rdkit/rdkit), and [Gemmi](https://github.com/project-gemmi/gemmi) teams for making their ligand curation rules, validation tools, and open-source structural bioinformatics libraries available to the community. We also thank the Barcelona Supercomputing Center (BSC-CNS, MareNostrum 5) and TÜBİTAK ULAKBİM (TRUBA) for high-performance computing resources.
