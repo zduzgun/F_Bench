@@ -665,7 +665,7 @@ def build_parser():
         p.add_argument("--ids-file", help="text file with one id per line")
         p.add_argument("--all", action="store_true", help="every eligible case")
         p.add_argument("--stratum", choices=sorted(EXPECTED["strata"]))
-        p.add_argument("--dev300", action="store_true", help="only the 300 KITE mode-selection cases")
+        p.add_argument("--dev300", action="store_true", help="only the 300 torsion-stratified KITE comparison cases")
         p.add_argument("--non-dev300", action="store_true", help="only the other cases")
 
     p = sub.add_parser("verify", help="check checksums, archives and consistency")

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "F_Bench: A Time-Split Known-Pocket Protein-Ligand Docking Benchmark (2023-06 to 2026-09)"
+message: "If you use this software or resource in scientific research, please cite it using the metadata below."
+type: software
+version: "1.0.0-rc.1"
+license: "Apache-2.0"
+repository-code: "https://github.com/zduzgun/F_Bench"
+abstract: "Deterministic time-split protein-ligand docking benchmark built from 1,515 RCSB PDB entries released after the Boltz-2 structural training cutoff."
+authors:
+  - family-names: "Düzgün"
+    given-names: "Zekeriya"
+    orcid: "https://orcid.org/0000-0001-6420-6292"
+    affiliation: "Department of Medical Biology, Faculty of Medicine, Giresun University, Giresun, Türkiye"

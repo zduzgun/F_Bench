@@ -13,7 +13,7 @@ A time-split, known-pocket protein-ligand docking benchmark built only from RCSB
 3. [How the 1,515 cases were selected](#how-the-1515-cases-were-selected)
 4. [What the known-pocket inputs contain](#what-the-known-pocket-inputs-contain)
 5. [Preparation outcomes and denominators](#preparation-outcomes-and-denominators)
-6. [KITE mode selection used 300, then all 1,396](#kite-mode-selection-used-300-then-all-1396)
+6. [KITE Apex evaluation on 300 and 1,396 cases](#kite-apex-evaluation-on-300-and-1396-cases)
 7. [Evaluation language](#evaluation-language)
 8. [Repository layout and file formats](#repository-layout-and-file-formats)
 9. [Quick start](#quick-start)
@@ -190,15 +190,13 @@ Use the denominators like this:
 - The 3 G1 cases have no reference and are never scored.
 - `g2_stereo_difference = 1` marks 272 cases (including the 3 G1 cases) whose template stereo differs from the crystal ligand. This is informational. They were not excluded.
 
-## KITE mode selection used 300, then all 1,396
+## KITE Apex evaluation on 300 and 1,396 cases
 
-Some cases were used to choose the product modes of the KITE3 and Apex software. The details matter for anyone who reuses this benchmark to compare against KITE results.
+The study lead clarified on 30 November and 10 December 2026 that F_Bench was used solely to evaluate standard KITE Apex and compare docking methods. The archived comparison covered all 15 nonempty combinations of KITE3, QVina2, GNINA and KITE-GA.
 
-- 300 of the 1,396 prepared cases were drawn for development: 50 from each of the ligand torsion bands 0-2, 3-5, 6-8, 9-11, 12-15 and 16 or more, ordered by a keyed SHA-256 of the complex id, before any score file was opened. `kite_mode_dev300 = 1` in `data/cases.tsv` marks them. The key is not published here.
-- The four-engine combinations (KITE3, QVina2, GNINA, KITE-GA, 15 combinations) were first compared on these 300 and the modes (Hop, Cruise, Soar, Apex) were chosen from that comparison.
-- The comparison was then repeated on all 1,396, so the other 1,096 cases (`kite_mode_dev300 = 0`) also took part in the mode selection.
-- **Consequence:** F_Bench is not an independent held-out test for the KITE modes. Success rates of KITE modes on F_Bench are development figures, not external evidence. Other groups can use all 1,512 or 1,396 cases for their own methods, but should not treat the DEV300 flag as a train and test split for KITE.
-- The 116 unprepared cases were never run by the four engines but stay in the 1,512 denominator.
+The first comparison included 300 prepared complexes, with 50 from each ligand torsion band (0–2, 3–5, 6–8, 9–11, 12–15 and 16 or more). Within each band the selection used a keyed SHA-256 of the complex ID before any score file was opened. The historical field `kite_mode_dev300` in `data/cases.tsv` identifies these cases. The full comparison included all 1,396 prepared complexes, including the original 300. The 116 additional reference cases lacked the prepared inputs needed for this four-engine comparison.
+
+Earlier reports called this a mode-selection exercise. The 300-case report records that its recommendations were not applied to the product executable. The clarification above concerns standard KITE Apex.
 
 ## Evaluation language
 
@@ -338,10 +336,37 @@ Between releases, a known error is announced in the CHANGELOG as a known issue w
 
 ## Sources, licences and citation
 
-- **Structures and metadata:** RCSB PDB (Search API, Data API, mmCIF files and the chemical component dictionary). Read the [wwPDB terms of use](https://www.wwpdb.org/about/usage-policies) for the source data. They apply to the PDB archive only. This repository does not grant any licence to its derived tables, shards or reference bundles.
+- **Structures and metadata:** RCSB PDB (Search API, Data API, mmCIF files and the chemical component dictionary). Read the [wwPDB terms of use](https://www.wwpdb.org/about/usage-policies) for the source data. They apply to the PDB archive only. Original author-curated selection tables and documentation in this repository are prepared under `CC BY 4.0` (`LICENSE-DATA.md`), while PDB archive structures remain under wwPDB `CC0 1.0`.
 - **Ligand rules:** PLINDER, commit `a59a88668bdede857fc51ef5d3606eb0b0f25504`, file `ligand_utils.py` (SHA-256 `7539938265b587089275a2e17340bc7d6c826676295d1786c4ca2062289ff337`) and the artefact list named above. Their rules were ported; no PLINDER file is copied here.
 - **Tools used in selection:** MMseqs2, RDKit, gemmi, NumPy. Evaluation uses PoseBusters 0.6.5.
 - **Reference sets used only for strata:** PDBbind v2020 and PoseBusters v1. They are third-party data under their own terms and are not included.
 - **Time scope:** Passaro et al., Boltz-2, as cited above. Related time-split benchmarks that were noted at design time: Runs N' Poses (bioRxiv 2025.02.03.636309) and Bento (bioRxiv 2025.12.30.696741). Overlap of identities with them was planned but is not reported here.
-- **Licences for this repository:** none chosen yet, neither for the code nor for the derived tables, shards and reference bundles. A licence decision and file must come before any public release.
-- **Citation:** to be added at the first release.
+- **Licences for this repository (prepared for public release):** First-party Python code (`tools/`, `tests/`) is licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`), permitting academic and commercial use. Author-curated selection tables and documentation are prepared under [CC BY 4.0](LICENSE-DATA.md); wwPDB structures carry `CC0 1.0` (`THIRD_PARTY_NOTICES.md`). (`zduzgun/F_Bench` is currently private pending institutional release confirmation.)
+- **Citation:** See [`CITATION.cff`](CITATION.cff).
+
+
+---
+
+## License, Commercial Use, Citation & Trademark
+
+### License
+
+F_Bench is prepared for release under the [Apache License, Version 2.0](LICENSE) (`SPDX-License-Identifier: Apache-2.0`). The license permits academic and commercial use, modification, and redistribution subject to its terms.
+
+Third-party software, model weights, datasets, and other materials retain their respective upstream licenses. See [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for component-level details.
+
+> **Repository Status:** Private release candidate `1.0.0-rc.1` (`PENDING_RIGHTS_CONFIRMATION`). Zero checksummed bytes under `data/`, `provenance/`, or `SHA256SUMS` were modified.
+
+### Citation
+
+If you use F_Bench in scientific research, please cite the software release ([`CITATION.cff`](CITATION.cff)) and associated publication as good scientific practice.
+
+### Commercial use
+
+Commercial use of the Apache-2.0-licensed software does not require a separate commercial agreement.
+
+Optional enterprise support, custom integrations, and managed deployment services may be offered separately under independent agreements.
+
+### Trademark
+
+The Apache-2.0 software license does not grant rights to use `KITE`, `KITE Studio`, `KITE Apex`, `KITE Affinity`, or `AssayHub` names, logos, or branding beyond reasonable nominative attribution permitted by applicable law and Section 6 of the license. See [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
