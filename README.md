@@ -2,7 +2,7 @@
 
 A time-split, known-pocket protein-ligand docking benchmark built only from RCSB PDB entries released between 2023-06-01 and 2026-09-30.
 
-- **Status:** private review candidate `1.0.0-rc.1`. No release, tag or DOI exists yet. The data are frozen; see [Versioning](#versioning-policy).
+- **Status:** Public review candidate `1.0.0-rc.1`. The dataset is frozen. See [Versioning](#versioning-policy).
 - **Content:** 1,515 selected protein-ligand complexes, one ligand per entry, with frozen selection records, prepared docking inputs for 1,396 of them, and evaluation references (crystal ligands) for 1,512.
 - **Tool:** `tools/fbench.py`, standard library only (Python 3.8 or newer; tested on 3.12 and 3.13). RDKit is needed only to repeat the final selection step.
 
@@ -136,7 +136,7 @@ All 1,515 entries are X-ray structures with resolution at most 2.5 Å and R-free
 
 ### Frozen code identity
 
-`provenance/protocol.json` records the SHA-256 of the selection script (`f8f0140295c11b51a98e9658b7c286ac6e44d3acaa91ffc711a704b9a04b2011`) and of its helper module (`f7d3d766b1e3bfa525339aecaa9446e56423cb4dbd9276ca00477c8fb5be64b6`), plus the library versions used (RDKit 2025.09.4, gemmi 0.7.5, NumPy 2.3.5, Python 3.13.15). The script itself is not copied into this repository; it lives in the private KITE research repository. `tools/import_freeze.py` shows how `data/` and `provenance/` were assembled from the original study directory.
+`provenance/protocol.json` records the SHA-256 of the selection script (`f8f0140295c11b51a98e9658b7c286ac6e44d3acaa91ffc711a704b9a04b2011`) and of its helper module (`f7d3d766b1e3bfa525339aecaa9446e56423cb4dbd9276ca00477c8fb5be64b6`), plus the library versions used (RDKit 2025.09.4, gemmi 0.7.5, NumPy 2.3.5, Python 3.13.15). The selection script remains in the original research workspace and is not included here. `tools/import_freeze.py` shows how `data/` and `provenance/` were assembled from the original study directory.
 
 ## What the known-pocket inputs contain
 
@@ -341,7 +341,7 @@ Between releases, a known error is announced in the CHANGELOG as a known issue w
 - **Tools used in selection:** MMseqs2, RDKit, gemmi, NumPy. Evaluation uses PoseBusters 0.6.5.
 - **Reference sets used only for strata:** PDBbind v2020 and PoseBusters v1. They are third-party data under their own terms and are not included.
 - **Time scope:** Passaro et al., Boltz-2, as cited above. Related time-split benchmarks that were noted at design time: Runs N' Poses (bioRxiv 2025.02.03.636309) and Bento (bioRxiv 2025.12.30.696741). Overlap of identities with them was planned but is not reported here.
-- **Licences for this repository (prepared for public release):** First-party Python code (`tools/`, `tests/`) is licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`), permitting academic and commercial use. Author-curated selection tables and documentation are prepared under [CC BY 4.0](LICENSE-DATA.md); wwPDB structures carry `CC0 1.0` (`THIRD_PARTY_NOTICES.md`). (`zduzgun/F_Bench` is currently private pending institutional release confirmation.)
+- **Licences for this repository:** First-party Python code (`tools/`, `tests/`) is licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`), permitting academic and commercial use. Author-curated selection tables and documentation are prepared under [CC BY 4.0](LICENSE-DATA.md); wwPDB structures carry `CC0 1.0` (`THIRD_PARTY_NOTICES.md`).
 - **Citation:** See [`CITATION.cff`](CITATION.cff).
 
 
@@ -355,7 +355,7 @@ F_Bench is licensed under the [Apache License, Version 2.0](LICENSE) (`SPDX-Lice
 
 Third-party software, model weights, datasets, and other materials retain their respective upstream licenses. See [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for component-level details.
 
-> **Repository Status:** Private release candidate `1.0.0-rc.1` (`PENDING_RIGHTS_CONFIRMATION`). Zero checksummed bytes under `data/`, `provenance/`, or `SHA256SUMS` were modified.
+> **Repository access.** [F_Bench](https://github.com/zduzgun/F_Bench) became public on 27 December 2026. The change in visibility left `data/`, `provenance/` and `SHA256SUMS` unchanged. The licensing terms above still apply.
 
 ### Citation
 
