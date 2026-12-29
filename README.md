@@ -5,6 +5,7 @@ A time-split, known-pocket protein-ligand docking benchmark built only from RCSB
 - **Status:** Public review candidate `1.0.0-rc.1`. The dataset is frozen. See [Versioning](#versioning-policy).
 - **Content:** 1,515 selected protein-ligand complexes, one ligand per entry, with frozen selection records, prepared docking inputs for 1,396 of them, and evaluation references (crystal ligands) for 1,512.
 - **Tool:** `tools/fbench.py`, standard library only (Python 3.8 or newer; tested on 3.12 and 3.13). RDKit is needed only to repeat the final selection step.
+- [Browse the interactive F_Bench atlas at Düzgün Lab](https://duzgunlab.com/f-bench/) by PDB ID or ligand.
 
 ## Contents
 
